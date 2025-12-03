@@ -313,3 +313,94 @@ body {
 .modal-body a:hover {
   text-decoration: underline;
 }
+/* =========================
+   ✅ MOBILE RESPONSIVE FIX
+   ========================= */
+
+@media (max-width: 768px) {
+
+  body {
+    background-size: cover;
+    background-position: center;
+  }
+
+  .overlay {
+    margin-top: 80vh;
+    padding: 20px 10px 60px;
+  }
+
+  .overlay-inner {
+    padding: 20px 16px 30px;
+    border-radius: 16px;
+  }
+
+  .title {
+    font-size: 1.8rem;
+    letter-spacing: 0.12em;
+  }
+
+  .subtitle {
+    font-size: 0.9rem;
+  }
+
+  .text-block {
+    font-size: 0.9rem;
+    line-height: 1.65;
+    text-align: left;
+  }
+
+  .news-inner {
+    font-size: 0.8rem;
+  }
+
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  .card-box {
+    padding: 12px;
+  }
+
+  .card-icon {
+    font-size: 1.6rem;
+  }
+
+  .card-box h3 {
+    font-size: 0.85rem;
+  }
+
+  .card-box p {
+    font-size: 0.7rem;
+  }
+
+  .map-wrapper iframe {
+    height: 260px;
+  }
+
+  .modal-card {
+    width: 96%;
+    padding: 16px;
+  }
+
+  .modal-title {
+    font-size: 1.3rem;
+  }
+
+  .modal-body {
+    font-size: 0.9rem;
+  }
+}
+
+/* EXTRA SMALL PHONES */
+@media (max-width: 480px) {
+
+  .title {
+    font-size: 1.5rem;
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
